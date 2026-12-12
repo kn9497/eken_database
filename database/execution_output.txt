@@ -1,0 +1,26 @@
+﻿
+============================================================================
+FILE: 01_schema.sql
+============================================================================
+============================================================================
+FILE: 02_seed_data.sql
+============================================================================
+============================================================================
+FILE: 03_procedural_sql.sql
+============================================================================
+============================================================================
+FILE: 04_queries_usecases.sql
+============================================================================
++-------------------+--------------+-------------------+----------+----------+
+| user_id           | full_name    | email             | role     | verified |
++-------------------+--------------+-------------------+----------+----------+
+| user-kabir-mathur | Kabir Mathur | kabir@example.com | customer |        1 |
++-------------------+--------------+-------------------+----------+----------+
+mysql.exe : ERROR 3065 (HY000) at line 31: Expression #1 of ORDER BY clause is not in SELECT list, references column 
+'eken_db.p.price_minor_units' which is not in SELECT list; this is incompatible with DISTINCT
+At D:\eken backend\database\run_all.ps1:36 char:28
++   Get-Content $path -Raw | & $mysqlExe @argsList 2>&1 | Out-File $out ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR 3065 (HY0...e with DISTINCT:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
